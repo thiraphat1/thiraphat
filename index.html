@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title> My friends</title>
+<link rel="icon" type="image/png" href="kkk.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+header {
+  background-color:#70506a;
+  padding: 30px;
+  text-align: center;
+  font-size: 35px;
+  color: white;
+}
+
+
+section {
+  display: flex;
+}
+
+
+nav {
+  flex: 1;
+  background: 	#655d92 ;
+  padding: 20px;
+}
+
+nav ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+nav li {
+  margin-bottom: 10px;
+}
+
+nav a {
+  color:Black ;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+
+article {
+  flex: 3;
+  background-color: #7f72a4 ;
+  padding: 20px;
+}
+
+
+footer {
+  background-color: #eeccff;
+  padding: 10px;
+  text-align: center;
+  color: white;
+}
+
+
+@media (max-width:600px) {
+  section {
+    flex-direction: column;
+  }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <h2>
+<span style='font-size:60px;'>&#127745;</span>
+  My friends 
+<span style='font-size:60px;'>&#127745;</span>  
+  </h2>
+</header>
+
+<section>
+
+<nav>
+  <ul>
+    <li><a href="#" onclick="IamName(); return false;">กัญญรัตน์ คำปุ้ม</a></li>
+    <li><a href="#" onclick="Myfriend1(); return false;">พิชญธิดา แฮนหลุน  </a></li>
+    <li><a href="#" onclick="Myfriend2(); return false;">ณัฐกานต์ เหลาแหลม </a></li>
+    <li><a href="#" onclick="Myfriend3(); return false;">นภัสสร ปาสิทธา</a></li>
+  </ul>
+</nav>
+
+<article>
+    <h1 id="title">กัญญรัตน์ คำปุ้ม<span style='font-size:50px;'>&#127749;</span></h1>
+
+   <img id="friendImage"
+         src="https://uploads.onecompiler.io/44qvfzcqr/1783225249724/e9889fe9-47c4-4922-b16a-4420cc7dcf4a.jpg"
+         alt="Friend"
+         width="300"
+         height="400">
+
+   
+
+
+ <aside>
+            
+     <p id="text1">
+        อยู่เงียบ ๆ ไม่ได้แปลว่าแพ้  
+    </p>
+
+    </aside>
+</article>
+
+</section>
+
+<footer>
+<p style="font-size:40px">
+    &#127755;
+   &#127755;
+    &#127755;</p>
+</footer>
+
+<script>
+
+function IamName() {
+
+document.getElementById("title").innerHTML = "กัญญรัตน์ คำปุ้ม<span style='font-size:50px;'>&#127749;</span>";
+
+document.getElementById("friendImage").src =
+"https://uploads.onecompiler.io/44qvfzcqr/1783225258226/b99db473-2562-4001-a622-cea6903f3ed7.jpg";
+
+document.getElementById("friendImage").width = 300;
+document.getElementById("friendImage").height = 400;
+
+document.getElementById("text1").innerHTML =
+"อยู่เงียบ ๆ ไม่ได้แปลว่าแพ้  ";
+
+
+
+}
+    
+function Myfriend1() {
+
+document.getElementById("title").innerHTML = "พิชญธิดา แฮนหลุน  <span style='font-size:50px;'>&#127746;</span>";
+
+document.getElementById("friendImage").width = 300;
+document.getElementById("friendImage").height = 400;
+
+document.getElementById("friendImage").src =
+"https://uploads.onecompiler.io/44qvfzcqr/1783225263535/28252846-a90d-45d0-bbb3-b53153371f28.jpg";
+
+document.getElementById("text1").innerHTML =
+"ยิ้มให้ไม่ได้แปลว่าใจดี";
+
+
+}
+
+function Myfriend2() {
+
+document.getElementById("title").innerHTML = "ณัฐกานต์ เหลาแหลม<span style='font-size:50px;'>&#9924;</span>";
+
+document.getElementById("friendImage").src =
+"https://uploads.onecompiler.io/44qvfzcqr/1783225266854/3f6334c2-f645-4587-bd61-e8f0f628e7f7.jpg";
+
+document.getElementById("friendImage").width = 300;
+document.getElementById("friendImage").height = 400;
+
+document.getElementById("text1").innerHTML =
+"ยิ้มไว้ โลกจะใจดีกับเรา";
+
+
+}
+
+function Myfriend3() {
+
+document.getElementById("title").innerHTML = "นภัสสร ปาสิทธา<span style='font-size:50px;'>&#127754;</span>";
+
+document.getElementById("friendImage").src =
+"https://uploads.onecompiler.io/44qvfzcqr/1783225253977/ce11f869-351f-46cd-99e8-487c82f1ae18.jpg";
+
+document.getElementById("friendImage").width = 300;
+document.getElementById("friendImage").height = 400;
+
+document.getElementById("text1").innerHTML = 
+"ใช้ชีวิตให้มีความสุข ในแบบของตัวเอง";
+
+
+}
+</script>
+
+</body>
+</html>
